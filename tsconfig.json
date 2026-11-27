@@ -1,5 +1,5 @@
 // TypeScript 6.0.3
-// Updated 21.11.2026
+// Updated 27.11.2026
 
 {
   "compilerOptions": {
@@ -40,7 +40,7 @@
     "resolvePackageJsonExports": true, // Consult the exports field of package.json files when reading from a package
     "resolvePackageJsonImports": true, // Consult the imports field of package.json files when reading from a package
     "rewriteRelativeImportExtensions": true, // Rewrite file extensions in relative import paths
-    "rootDir": "./src", // Relative path to the root directory of input files
+    "rootDir": ".", // Relative path to the root directory of input files
     "rootDirs": null, // Use many virtual directories acting as a single root
     "typeRoots": null, // Only include packages listed for compilation
     "types": ["node"], // Only include packages listed in the global scope
