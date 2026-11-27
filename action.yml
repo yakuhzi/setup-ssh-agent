@@ -9,7 +9,7 @@ inputs:
     description: 'Private SSH key to register in the SSH Agent'
     required: true
 runs:
-  using: 'node20'
+  using: 'node24'
   main: 'dist/index.js'
 branding:
   color: 'yellow'
