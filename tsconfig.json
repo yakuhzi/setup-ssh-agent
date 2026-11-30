@@ -1,5 +1,5 @@
 // TypeScript 6.0.3
-// Updated 27.11.2026
+// Updated 05.12.2026
 
 {
   "compilerOptions": {
@@ -120,6 +120,6 @@
   "files": null, // Allowlist of files to include in the program
   "include": null, // Filenames or patterns to include in the program
   "extends": [], // Path to another configuration file to inherit from
-  "exclude": ["node_modules"], // Filenames or patterns to exclude from the program
+  "exclude": ["node_modules", "**/dist/*"], // Filenames or patterns to exclude from the program
   "references": null // References to structure your TypeScript programs into smaller pieces
 }

@@ -1,4 +1,4 @@
-# Updated 06.02.2025
+# Updated 05.12.2026
 
-eslint.config.mjs linguist-vendored
-prettier.config.mjs linguist-vendored
+**/eslint.config*.mjs linguist-vendored
+**/prettier.config*.mjs linguist-vendored

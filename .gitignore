@@ -1,4 +1,4 @@
-# Updated 29.05.2025
+# Updated 05.12.2026
 
 # macOS
 .DS_Store
@@ -11,6 +11,7 @@
 # Node.js
 node_modules/
 dist/
+**/*.tsbuildinfo
 
 # dotenv environment variables file
 .env

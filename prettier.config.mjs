@@ -1,5 +1,5 @@
-// Prettier 3.10.1
-// Updated 21.11.2026
+// Prettier 3.10.2
+// Updated 05.12.2026
 
 const config = {
   experimentalTernaries: false, // Try prettier's new ternary formatting

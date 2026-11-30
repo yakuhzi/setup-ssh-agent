@@ -1,5 +1,5 @@
 // ESLint 10.16.0 / TS-ESLint 8.74.0
-// Updated 27.11.2026
+// Updated 05.12.2026
 
 import tseslint from 'typescript-eslint'
 import globals from 'globals'
@@ -407,7 +407,7 @@ export default tseslint.config(
       // Enforce the consistent use of either function declarations or expressions assigned to variables
       'func-style': [
         'error',
-        // Requires the use of function expressions instead of function declarations
+        // Requires the use of function declarations instead of function expressions
         'declaration',
         {
           // Allows the use of arrow functions.
@@ -438,7 +438,7 @@ export default tseslint.config(
           // Enforces identifier length convention for property names
           properties: 'always',
           // Array of exceptions that will not be checked
-          exceptions: ['id', 'fs', 'to', 'a', 'b', 'x', 'y'],
+          exceptions: ['id', 'it', 'to', 'ws', 'a', 'b', 'x', 'y', 'fs', 'ms'],
           // Patterns that will not be checked
           exceptionPatterns: [],
         },
@@ -648,7 +648,7 @@ export default tseslint.config(
         },
       ],
       // Disallow declarations in the global scope
-      'no-implicit-globals': 'off',
+      'no-implicit-globals': 'error',
       // Disallow the use of eval()-like methods
       'no-implied-eval': 'off', // Handled by TS-ESLint
       // Disallow inline comments after code
@@ -1473,7 +1473,7 @@ export default tseslint.config(
       // Disallow non-null assertions after an optional chain expression
       '@typescript-eslint/no-non-null-asserted-optional-chain': 'error',
       // Disallow non-null assertions using the ! postfix operator
-      '@typescript-eslint/no-non-null-assertion': 'off',
+      '@typescript-eslint/no-non-null-assertion': 'error',
       // Disallow variable redeclaration
       '@typescript-eslint/no-redeclare': [
         'off', // Handled by TypeScript compiler
@@ -1683,7 +1683,7 @@ export default tseslint.config(
         'error',
         {
           // Whether the rule checks function declarations
-          functions: true,
+          functions: false,
           // Whether the rule checks class declarations
           classes: true,
           // Whether the rule checks variable declarations
@@ -1940,7 +1940,8 @@ export default tseslint.config(
           allowString: true,
         },
       ],
-      '@typescript-eslint/strict-void-return': 'off', // Callback return values are intentionally ignored by consumers
+      // Disallow passing a value-returning function in a position accepting a void function
+      '@typescript-eslint/strict-void-return': 'off', // Allow returning values in forEach and similar functions
       // Require switch-case statements to be exhaustive
       '@typescript-eslint/switch-exhaustiveness-check': [
         'error',

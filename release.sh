@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Updated 06.06.2025
+# Updated 05.12.2026
 
 # Major tag version
 VERSION="v2"

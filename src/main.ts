@@ -1,10 +1,12 @@
 import * as core from '@actions/core'
 import * as childProcess from 'child_process'
 import fs from 'fs'
+import { homedir } from 'node:os'
+import { join } from 'node:path'
 
 export function run(): void {
   try {
-    const sshDir = `${process.env['HOME']!}/Desktop/.ssh`
+    const sshDir = join(homedir(), 'Desktop', '.ssh')
 
     const publicKey = core.getInput('ssh-public-key', { required: true })
     const privateKey = core.getInput('ssh-private-key', { required: true })
